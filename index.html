@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ELIX — Detailing Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="loading">
+
+<!-- PREMIUM GSAP PRELOADER -->
+<div id="loader">
+  <div class="loader-content">
+    <img src="logo.png" alt="Elix Logo" class="loader-logo">
+    <div class="loader-text">
+      <span>ELIX</span>
+      <span>DETAILING STUDIO</span>
+    </div>
+  </div>
+  <div class="loader-progress"><i></i></div>
+  <small>LOADING <b id="load-counter">00</b>%</small>
+</div>
+
+<div class="progress"><i></i></div>
+<div class="cursor"></div><div class="dot"></div>
+<button class="sound-toggle" aria-label="Toggle sound"><span></span> SOUND <b>OFF</b></button>
+
+<header class="nav">
+<a class="logo" href="#top"><img src="logo.png" alt="Elix Detailing Studio" class="nav-img"></a>
+<nav><a href="#collection">Collection</a><a href="#experience">Experience</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+<a class="navbtn" href="#contact">BOOK A DRIVE ↗</a><button class="menu">☰</button>
+</header>
+
+<!-- SCROLL SMOOTHER WRAPPER -->
+<div id="smooth-wrapper">
+  <div id="smooth-content">
+    <main id="top">
+      
+      <!-- 1. IMAGE SEQUENCE SCRUB HERO -->
+      <section class="hero-scrub" id="hero-scrub-section">
+        <div class="hero-scrub-pin" id="hero-scrub-pin">
+          
+          <div class="hero-bg-accent" id="hero-bg-accent"></div>
+          <div class="hero-bg-overlay-1"></div>
+          <div class="hero-bg-overlay-2"></div>
+          <div class="hero-bg-overlay-3"></div>
+
+          <div class="hero-content-wrapper">
+            <h2 class="hero-title hero-title-top" id="hero-title-top">ELIX</h2>
+            
+            <div class="hero-scrub-card" id="hero-scrub-card">
+              <div class="hero-card-inner-shadow"></div>
+              <canvas id="hero-canvas" class="hero-canvas"></canvas>
+            </div>
+            
+            <h2 class="hero-title hero-title-bottom" id="hero-title-bottom">STUDIO</h2>
+          </div>
+          
+        </div>
+      </section>
+
+      <!-- 2. HORIZONTAL SCROLL TEXT -->
+      <section class="Horizontal">
+        <div class="container">
+          <h3 class="Horizontal__text heading-xl">
+            PERFORMANCE, PRESENCE AND CRAFTSMANSHIP — WITHOUT COMPROMISE.
+          </h3>
+        </div>
+      </section>
+
+      <!-- 3. BENTO GRID FLIP GALLERY -->
+      <div class="gallery-wrap">
+        <div class="gallery gallery--bento gallery--switch" id="gallery-8">
+          <div class="gallery__item"><img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1200&q=90" alt="Detail" /></div>
+          <div class="gallery__item"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=90" alt="Detail" /></div>
+          <div class="gallery__item"><img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=1200&q=90" alt="Detail" /></div>
+          <div class="gallery__item"><img src="https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=1200&q=90" alt="Detail" /></div>
+          <div class="gallery__item"><img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&w=1200&q=90" alt="Detail" /></div>
+          <div class="gallery__item"><img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1200&q=90" alt="Detail" /></div>
+          <div class="gallery__item"><img src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?auto=format&fit=crop&w=1200&q=90" alt="Detail" /></div>
+          <div class="gallery__item"><img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1200&q=90" alt="Detail" /></div>
+        </div>
+      </div>
+
+      <!-- 4. EDITORIAL CONTENT -->
+      <section class="section editorial-text">
+        <div class="label"><span>ELIX DESIGN</span><span>THE PHILOSOPHY</span></div>
+        <div class="ed-grid">
+          <h2>Engineering<br>meets art.</h2>
+          <div>
+            <p>Every vehicle in our collection represents the pinnacle of automotive engineering. We believe a car is more than a machine; it is a visceral experience designed to move the soul as much as the body.</p>
+            <p>From the precise stitching of the leather to the acoustic perfection of the exhaust note, no detail is overlooked. Scroll down to view the exclusive showroom gallery.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. HORIZONTAL STRIP GALLERY -->
+      <section id="portfolio">
+        <div class="container-fluid">
+          <div class="horiz-gallery-wrapper">
+            <div class="horiz-gallery-strip">
+              <div class="project-wrap"><img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1200&q=90" alt="Car" /></div>
+              <div class="project-wrap"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=90" alt="Car" /></div>
+              <div class="project-wrap"><img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=1200&q=90" alt="Car" /></div>
+              <div class="project-wrap"><img src="https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=1200&q=90" alt="Car" /></div>
+              <div class="project-wrap"><img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&w=1200&q=90" alt="Car" /></div>
+              <div class="project-wrap"><img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1200&q=90" alt="Car" /></div>
+              <div class="project-wrap"><img src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?auto=format&fit=crop&w=1200&q=90" alt="Car" /></div>
+              <div class="project-wrap"><img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1200&q=90" alt="Car" /></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. COLLECTION -->
+      <section class="intro" id="collection">
+        <div class="label"><span>01</span><span>THE COLLECTION</span></div>
+        <div class="intro-grid"><h2>Cars are<br><span>emotion.</span></h2><div><p>We curate automobiles that turn a journey into an event. Performance, presence and craftsmanship — without compromise.</p><a class="circle" href="#experience">DISCOVER<br>MORE ↘</a></div></div>
+      </section>
+
+      <!-- CARS -->
+      <section class="cars">
+        <article class="car big"><img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=2000&q=90" alt="G 63"><div class="shade"></div><div class="info"><small>01 · PERFORMANCE SUV</small><h3>G 63</h3><b>577 HP · 4.5S</b></div></article>
+        <article class="car second"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=90" alt="911"><div class="shade"></div><div class="info"><small>02 · ICON</small><h3>911</h3><b>450 HP · 3.7S</b></div></article>
+        <article class="car third"><img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=1800&q=90" alt="AMG GT"><div class="shade"></div><div class="info"><small>03 · GRAND TOURER</small><h3>AMG GT</h3><b>577 HP · 3.2S</b></div></article>
+      </section>
+
+      <!-- 7. EXPERIENCE SECTION -->
+      <section class="sequence" id="experience">
+        <div class="pin">
+          <div class="seq-bg"></div>
+          <div class="seq-copy"><small>02 / IMMERSIVE EXPERIENCE</small><h2>Come<br><em>closer.</em></h2><p>Scroll slowly. The machine moves toward you.</p></div>
+          <div class="machine"><div class="car-image"></div><div class="car-vignette"></div><div class="window"><img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=2200&q=92" alt="Car Window"></div><div class="glass"></div><div class="edge"></div></div>
+          <div class="inside"><b>THE CABIN</b><span>Where every journey begins</span></div>
+          <div class="status">SCROLL <b>01</b> ━━━ 04</div>
+        </div>
+      </section>
+
+      <!-- 8. NUMBERS SECTION -->
+      <section class="numbers">
+        <div class="label"><span>03</span><span>ENGINEERED TO MOVE</span></div>
+        <div class="num-head"><h2>Numbers<br><span>matter.</span></h2><p>But the feeling after the numbers is what stays with you.</p></div>
+        <div class="num-row"><div><b>577</b><small>HORSEPOWER</small></div><div><b>4.0</b><small>V8 BITURBO</small></div><div><b>3.2</b><small>0 — 100 KM/H</small></div><div><b>700</b><small>NM TORQUE</small></div></div>
+      </section>
+
+      <!-- 9. STORY SECTION -->
+      <section class="story">
+        <div class="story-a"><img src="https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=2000&q=90" alt="Detail 1"></div>
+        <div class="story-copy"><small>04 / CRAFT</small><h2>Every line<br>has purpose.</h2><p>From the silhouette to the smallest stitch, every detail is designed to be noticed without asking for attention.</p></div>
+        <div class="story-b"><img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1600&q=90" alt="Detail 2"></div>
+      </section>
+
+      <!-- 10. SERVICES SECTION -->
+      <section class="services" id="services">
+        <div class="label"><span>05</span><span>WHAT WE DO</span></div>
+        <div class="service-head"><h2>Beyond<br><span>the drive.</span></h2><p>Complete automotive care for cars that deserve more.</p></div>
+        <div class="list">
+        <a href="#contact"><i>01</i><h3>Premium Detailing</h3><p>Exterior + interior restoration</p><b>↗</b></a>
+        <a href="#contact"><i>02</i><h3>Ceramic Coating</h3><p>Long-term gloss & protection</p><b>↗</b></a>
+        <a href="#contact"><i>03</i><h3>Paint Protection Film</h3><p>Invisible protection for paint</p><b>↗</b></a>
+        <a href="#contact"><i>04</i><h3>Vehicle Sourcing</h3><p>Find your exact specification</p><b>↗</b></a>
+        </div>
+      </section>
+
+      <!-- 11. BEFORE/AFTER SECTION -->
+      <section class="before-after" id="results">
+        <div class="label"><span>06</span><span>THE TRANSFORMATION</span></div>
+        <div class="ba-head"><h2>See the<br><span>difference.</span></h2><p>Drag the line to compare a protected, corrected finish with the starting surface.</p></div>
+        <div class="ba-wrap">
+          <img class="ba-after" src="https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=2200&q=90" alt="Detailed car">
+          <div class="ba-before"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2200&q=90" alt="Car before detailing"></div>
+          <div class="ba-line"><i></i></div>
+          <input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Before and after comparison">
+          <div class="ba-label before">BEFORE</div><div class="ba-label after">AFTER</div>
+        </div>
+      </section>
+
+      <!-- 12. TESTIMONIALS SECTION -->
+      <section class="testimonials">
+        <div class="label"><span>07</span><span>THE ELIX STANDARD</span></div>
+        <div class="quote-grid">
+          <div><span class="quote-mark">“</span><h2>It feels less like a showroom and more like a private automotive club.</h2></div>
+          <div class="quote-meta"><b>ARJUN S.</b><span>ELIX CLIENT · G 63</span></div>
+        </div>
+      </section>
+
+      <!-- 13. CONTACT SECTION -->
+      <section class="final" id="contact"><div class="final-bg"></div><div class="final-copy"><small>08 / YOUR NEXT MOVE</small><h2>Let's talk<br><em>cars.</em></h2><p>Tell us what you drive, what you want, or where you want to go next.</p><div class="buttons"><a class="btn light" target="_blank" href="https://wa.me/918264121920">WHATSAPP US ↗</a><a class="link" href="mailto:hello@elix.in">HELLO@ELIX.IN</a></div></div></section>
+      
+      <footer>
+        <div style="display:flex; align-items:center; gap: 10px;">
+          <img src="logo.png" alt="Elix Logo" style="height: 18px; filter: grayscale(1); object-fit: contain;">
+          <b>ELIX DETAILING STUDIO</b>
+        </div>
+        <span>AMRITSAR · INDIA</span>
+        <span>© 2026 ELIX DETAILING STUDIO</span>
+      </footer>
+
+    </main>
+  </div>
+</div>
+
+<!-- ===================================================================
+     CORE GSAP & PLUGINS - STRICTLY USING PROVIDED NON-TRIAL VERSIONS
+     =================================================================== -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Flip.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollSmoother.min.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
